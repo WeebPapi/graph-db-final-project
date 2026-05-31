@@ -166,4 +166,4 @@ cypher/02_load_data.cypher
 ## Teaching Takeaway
 
 Graph databases are not better for everything. They are better when relationships
-are the main thing we need to query.
+are the main thing we need to query
